@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131A29"/>
+      <stop offset="100%" stop-color="#242A3B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#E5A45A" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#131A29" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#glow)"/>
+  <g opacity="0.12" stroke="#31B8AD" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/>
+    <line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+  </g>
+  <circle cx="400" cy="145" r="70" fill="#E5A45A" fill-opacity="0.18" stroke="#E5A45A" stroke-width="2"/>
+        <path d="M0 310 Q200 225 420 300 T800 280 L800 450 L0 450 Z" fill="#D6A84F" fill-opacity="0.14"/>
+        <path d="M0 360 Q240 310 480 355 T800 340 L800 450 L0 450 Z" fill="#31B8AD" fill-opacity="0.22"/>
+        <path d="M0 395 Q150 375 300 395 T600 395 T800 390" stroke="#31B8AD" stroke-width="2.5"/>
+</svg>
