@@ -1,0 +1,20 @@
+{
+  "name": "roots-app",
+  "version": "1.0.0",
+  "description": "ریشه | ROOTS — اپلیکیشن آموزشی، فرهنگی و تعاملی اطلس امید ایران",
+  "private": true,
+  "scripts": {
+    "build": "node build-inline.js && npx esbuild js/app.js --bundle --outfile=bundle.js --format=iife --platform=browser --minify",
+    "sync": "npm run build && npx cap sync android",
+    "open": "npx cap open android",
+    "deploy": "npm run sync && npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/android": "^6.0.0",
+    "esbuild": "^0.21.0"
+  }
+}
