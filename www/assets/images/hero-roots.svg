@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#16263D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#31B8AD" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0B1220" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#glow)"/>
+  <g opacity="0.12" stroke="#D6A84F" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/>
+    <line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+  </g>
+  <circle cx="400" cy="190" r="115" stroke="#D6A84F" stroke-opacity="0.28" stroke-width="1.5"/>
+        <circle cx="400" cy="190" r="160" stroke="#31B8AD" stroke-opacity="0.18" stroke-dasharray="6 8" stroke-width="1.5"/>
+        <path d="M400 245 C400 295, 340 325, 270 360 M400 245 C400 300, 460 325, 530 360 M400 265 C395 320, 375 355, 355 390 M400 265 C405 320, 425 355, 445 390" stroke="#D6A84F" stroke-width="4" stroke-linecap="round"/>
+        <line x1="220" y1="245" x2="580" y2="245" stroke="#31B8AD" stroke-opacity="0.4" stroke-width="2"/>
+        <path d="M400 245 L400 105" stroke="#31B8AD" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M400 165 C400 110, 465 92, 495 112 C480 155, 438 175, 400 165 Z" fill="#31B8AD" fill-opacity="0.26" stroke="#31B8AD" stroke-width="3"/>
+        <path d="M400 135 C400 88, 342 75, 315 95 C328 134, 365 148, 400 135 Z" fill="#D6A84F" fill-opacity="0.22" stroke="#D6A84F" stroke-width="3"/>
+</svg>

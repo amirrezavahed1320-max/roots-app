@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B1220" id="meta-theme-color" />
+  <meta name="description" content="ریشه | ROOTS — اپلیکیشن آموزشی، فرهنگی و تعاملی اطلس امید ایران" />
+  <title>ریشه | ROOTS</title>
+
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./assets/images/hero-roots.svg" />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/polish.css" />
+</head>
+<body>
+  <div class="app-shell">
+
+    <!-- صفحه ورود (Splash Screen) -->
+    <div id="splash-screen" class="splash-screen" role="status" aria-label="در حال بارگذاری ریشه">
+      <div class="splash-content">
+        <svg class="roots-logo" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path class="logo-root" d="M60 66 C60 80, 48 88, 34 96 M60 66 C60 82, 72 88, 86 96 M60 72 C60 88, 56 98, 50 106 M60 72 C60 88, 66 96, 72 104" stroke="#D6A84F" stroke-width="3.2" stroke-linecap="round"/>
+          <line x1="28" y1="66" x2="92" y2="66" stroke="#1C2A3D" stroke-width="2" stroke-linecap="round"/>
+          <path class="logo-stem" d="M60 66 L60 30" stroke="#31B8AD" stroke-width="3.5" stroke-linecap="round"/>
+          <path class="logo-leaf-right" d="M60 44 C60 28, 78 22, 86 28 C82 40, 70 46, 60 44 Z" fill="#31B8AD" fill-opacity="0.22" stroke="#31B8AD" stroke-width="2.6" stroke-linejoin="round"/>
+          <path class="logo-leaf-left" d="M60 36 C60 22, 44 18, 36 24 C40 35, 50 39, 60 36 Z" fill="#D6A84F" fill-opacity="0.2" stroke="#D6A84F" stroke-width="2.6" stroke-linejoin="round"/>
+        </svg>
+        <h1 class="splash-title">ریشه</h1>
+        <span class="splash-en">ROOTS</span>
+        <p class="splash-slogan">هر شهر، یک ریشه؛ هر ریشه، یک داستان</p>
+      </div>
+    </div>
+
+    <!-- صفحه معرفی اولیه ۳ اسلایدی -->
+    <div id="onboarding-overlay" class="onboarding-overlay hidden" aria-modal="true" role="dialog"></div>
+
+    <!-- هدر بالا -->
+    <header class="app-header" id="app-header">
+      <div class="header-right">
+        <button class="header-back-btn hidden" id="header-back-btn" aria-label="بازگشت">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18l6-6-6-6"/>
+          </svg>
+        </button>
+
+        <div class="header-brand" id="header-brand">
+          <svg class="header-logo" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+            <path d="M60 66 C60 80, 48 88, 34 96 M60 66 C60 82, 72 88, 86 96" stroke="#D6A84F" stroke-width="5.5" stroke-linecap="round"/>
+            <path d="M60 66 L60 32" stroke="#31B8AD" stroke-width="5.5" stroke-linecap="round"/>
+            <path d="M60 44 C60 28, 78 22, 86 28 C82 40, 70 46, 60 44 Z" fill="#31B8AD" fill-opacity="0.2" stroke="#31B8AD" stroke-width="4.5"/>
+          </svg>
+          <div class="header-title-wrap">
+            <span class="header-title" id="header-title">ریشه</span>
+            <span class="header-subtitle" id="header-subtitle">نهال امید و مقاومت</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button class="icon-btn" data-route="search" aria-label="جست‌وجو" title="جست‌وجو">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="11" cy="11" r="7"/>
+            <path d="M20 20l-3.5-3.5"/>
+          </svg>
+        </button>
+        <button class="icon-btn" data-route="favorites" aria-label="علاقه‌مندی‌ها" title="علاقه‌مندی‌ها">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+            <path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4.2L5 21V5a1 1 0 0 1 1-1z"/>
+          </svg>
+        </button>
+        <button class="icon-btn" data-route="settings" aria-label="تنظیمات" title="تنظیمات">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.08a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.08a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- ناحیه رندر صفحات -->
+    <main id="app-view" class="app-view" role="main"></main>
+
+    <!-- منوی پایین -->
+    <nav class="bottom-nav" aria-label="منوی اصلی">
+      <button class="nav-item active" data-route="home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round">
+          <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"/>
+        </svg>
+        <span>خانه</span>
+      </button>
+
+      <button class="nav-item" data-route="atlas">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round">
+          <path d="M9 4l-6 2v14l6-2 6 2 6-2V4l-6 2-6-2z"/>
+          <path d="M9 4v14M15 6v14"/>
+        </svg>
+        <span>اطلس ایران</span>
+      </button>
+
+      <button class="nav-item" data-route="learning">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 20V10"/>
+          <path d="M12 10c0-4 3-7 7-7 0 4-3 7-7 7z"/>
+          <path d="M12 13c0-3.5-2.5-6-6-6 0 3.5 2.5 6 6 6z"/>
+        </svg>
+        <span>نهال آگاهی</span>
+      </button>
+
+      <button class="nav-item" data-route="initiatives">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+        <span>فردای روشن</span>
+      </button>
+
+      <button class="nav-item" data-route="stories">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round">
+          <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5v-16z"/>
+          <path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/>
+        </svg>
+        <span>روایت‌ها</span>
+      </button>
+
+      <button class="nav-item" data-route="dana">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          <path d="M8 10h8M8 14h5"/>
+        </svg>
+        <span>دانا</span>
+      </button>
+
+      <button class="nav-item" data-route="profile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+          <circle cx="12" cy="8" r="4"/>
+          <path d="M4 20c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5"/>
+        </svg>
+        <span>پروفایل من</span>
+      </button>
+    </nav>
+
+    <!-- پیام شناور بازخورد -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <!-- دیالوگ تأیید عملیات -->
+    <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div class="modal-box">
+        <h3 class="modal-title" id="modal-title">تأیید عملیات</h3>
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="modal-actions">
+          <button class="btn btn-secondary btn-sm" id="modal-cancel">انصراف</button>
+          <button class="btn btn-danger btn-sm" id="modal-confirm">تأیید</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="bundle.js"></script>
+</body>
+</html>

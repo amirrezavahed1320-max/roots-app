@@ -1,0 +1,1712 @@
+/* =========================================================
+   کارت‌ها و دکمه‌های استاندارد
+   ========================================================= */
+.card {
+  background: var(--gradient-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  box-shadow: var(--shadow-card);
+}
+
+.card-interactive {
+  cursor: pointer;
+  transition: transform var(--t-fast) ease, border-color var(--t-fast) ease;
+}
+
+.card-interactive:active {
+  transform: scale(0.98);
+  border-color: var(--border-strong);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform var(--t-fast) ease, opacity var(--t-fast) ease, background-color var(--t-fast) ease;
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.btn-primary {
+  background: var(--accent-teal);
+  color: var(--text-on-accent);
+}
+
+.btn-gold {
+  background: var(--accent-gold);
+  color: var(--text-on-accent);
+}
+
+.btn-secondary {
+  background: var(--bg-surface-2);
+  color: var(--text-primary);
+  border-color: var(--border-subtle);
+}
+
+.btn-danger {
+  background: var(--accent-danger-soft);
+  color: var(--accent-danger);
+  border-color: rgba(217, 107, 107, 0.3);
+}
+
+.btn-sm {
+  padding: 7px 13px;
+  font-size: 0.8rem;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+/* برچسب‌ها و چیپ‌ها */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.badge-teal {
+  background: var(--accent-teal-soft);
+  color: var(--accent-teal);
+}
+
+.badge-gold {
+  background: var(--accent-gold-soft);
+  color: var(--accent-gold);
+}
+
+.badge-warning {
+  background: var(--accent-warning-soft);
+  color: var(--accent-warning);
+}
+
+.badge-neutral {
+  background: var(--bg-surface-2);
+  color: var(--text-secondary);
+}
+
+.chips-row {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scrollbar-width: none;
+}
+
+.chips-row::-webkit-scrollbar {
+  display: none;
+}
+
+.chip {
+  flex-shrink: 0;
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--t-fast) ease;
+}
+
+.chip.active {
+  background: var(--accent-teal-soft);
+  color: var(--accent-teal);
+  border-color: var(--accent-teal);
+}
+
+/* =========================================================
+   کارت هیرو صفحه خانه (Hero Card)
+   ========================================================= */
+.hero-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-soft);
+  min-height: 235px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 2;
+  padding: var(--space-lg) var(--space-md) var(--space-md);
+  background: var(--gradient-hero);
+}
+
+.hero-title {
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: #F5F5F0;
+  margin: 8px 0 6px;
+  line-height: 1.4;
+}
+
+.hero-desc {
+  font-size: 0.86rem;
+  color: #C5CDD9;
+  margin-bottom: var(--space-md);
+}
+
+/* کارت پیش‌نمایش اطلس در خانه */
+.atlas-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  background: linear-gradient(135deg, rgba(49, 184, 173, 0.14) 0%, var(--bg-card) 60%);
+  border: 1px solid rgba(49, 184, 173, 0.28);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+}
+
+.atlas-banner-icon {
+  width: 68px;
+  height: 68px;
+  flex-shrink: 0;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface-2);
+  border: 1px solid var(--border-subtle);
+  display: grid;
+  place-items: center;
+  color: var(--accent-teal);
+}
+
+/* =========================================================
+   کارت‌های Editorial روایت‌ها و درس‌ها
+   ========================================================= */
+.editorial-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.editorial-cover {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--bg-surface-2);
+  overflow: hidden;
+}
+
+.editorial-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.editorial-cover-badges {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  left: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.editorial-body {
+  padding: var(--space-md);
+}
+
+.editorial-title {
+  font-size: 1.02rem;
+  font-weight: 800;
+  line-height: 1.45;
+  margin-bottom: 6px;
+}
+
+.editorial-summary {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.meta-item svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* کارت‌های افقی کوچک (درس‌ها و فعالیت‌های مردمی در خانه) */
+.mini-card {
+  width: 225px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.mini-card-img {
+  width: 100%;
+  height: 112px;
+  object-fit: cover;
+}
+
+.mini-card-body {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.mini-card-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.mini-card-desc {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* دکمه علاقه‌مندی روی کارت‌ها */
+.fav-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(11, 18, 32, 0.68);
+  backdrop-filter: blur(6px);
+  color: #F5F5F0;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: transform var(--t-fast) ease, color var(--t-fast) ease;
+}
+
+.fav-btn.saved {
+  color: var(--accent-gold);
+  border-color: var(--accent-gold);
+}
+
+.fav-btn:active {
+  transform: scale(0.88);
+}
+
+.fav-btn svg {
+  width: 17px;
+  height: 17px;
+}
+
+/* =========================================================
+   اطلس تعاملی ایران (Interactive SVG Map)
+   ========================================================= */
+.atlas-stage {
+  position: relative;
+  background: radial-gradient(circle at 50% 45%, #16243A 0%, var(--bg-card) 82%);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  height: 350px;
+  touch-action: none;
+}
+
+.atlas-viewport {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  transform-origin: center center;
+  transition: transform 0.18s ease-out;
+  cursor: grab;
+}
+
+.atlas-viewport:active {
+  cursor: grabbing;
+}
+
+.atlas-viewport svg {
+  width: 92%;
+  height: 92%;
+}
+
+.iran-province {
+  fill: #1C2A3D;
+  stroke: #344864;
+  stroke-width: 1.2;
+  cursor: pointer;
+  transition: fill 0.2s ease, stroke 0.2s ease, filter 0.2s ease;
+}
+
+.iran-province.has-data {
+  fill: #213A52;
+  stroke: rgba(49, 184, 173, 0.65);
+}
+
+.iran-province:hover {
+  fill: #2A4B63;
+}
+
+.iran-province.selected {
+  fill: var(--accent-teal);
+  stroke: var(--accent-gold);
+  stroke-width: 2;
+  filter: drop-shadow(0 0 10px rgba(49, 184, 173, 0.55));
+}
+
+.atlas-controls {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  z-index: 5;
+}
+
+.atlas-ctrl-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: rgba(11, 18, 32, 0.85);
+  color: #F5F5F0;
+  font-size: 1rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.atlas-selected-bar {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  left: 56px;
+  background: rgba(11, 18, 32, 0.88);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  z-index: 5;
+}
+
+.atlas-selected-name {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #F5F5F0;
+}
+
+.atlas-legend {
+  display: flex;
+  gap: 14px;
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+}
+
+.legend-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  margin-left: 5px;
+  vertical-align: middle;
+}
+
+/* =========================================================
+   نهال آگاهی: درس و آزمونک (Microlearning & Quiz)
+   ========================================================= */
+.progress-track {
+  width: 100%;
+  height: 7px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-surface-2);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: var(--gradient-brand);
+  transition: width 0.35s var(--ease-smooth);
+}
+
+.lesson-hook {
+  background: linear-gradient(135deg, var(--accent-gold-soft), var(--bg-card));
+  border-right: 3px solid var(--accent-gold);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.lesson-example {
+  background: linear-gradient(135deg, var(--accent-teal-soft), var(--bg-card));
+  border-right: 3px solid var(--accent-teal);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+}
+
+.takeaway-item {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  background: var(--bg-surface-2);
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+}
+
+.takeaway-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--accent-gold-soft);
+  color: var(--accent-gold);
+  font-size: 0.78rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+/* آزمونک چهارگزینه‌ای */
+.quiz-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+}
+
+.quiz-question {
+  font-size: 0.98rem;
+  font-weight: 700;
+  margin: 10px 0 14px;
+}
+
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.quiz-option {
+  width: 100%;
+  text-align: right;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface-2);
+  color: var(--text-primary);
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: all var(--t-fast) ease;
+}
+
+.quiz-option:hover:not(:disabled) {
+  border-color: var(--accent-teal);
+}
+
+.quiz-option.correct {
+  background: rgba(49, 184, 173, 0.2);
+  border-color: var(--accent-teal);
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.quiz-option.wrong {
+  background: var(--accent-danger-soft);
+  border-color: var(--accent-danger);
+}
+
+.quiz-explanation {
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface-2);
+  border-right: 3px solid var(--accent-teal);
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* =========================================================
+   جزئیات روایت (Editorial Article) و منابع
+   ========================================================= */
+.article-hero {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+
+.article-hero img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.article-content p {
+  margin-bottom: 14px;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  line-height: 1.95;
+  text-align: justify;
+}
+
+.source-box {
+  background: var(--bg-surface-2);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.source-box strong {
+  color: var(--accent-gold);
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* کارت مراحل فعالیت مردمی (نیاز -> اقدام -> اثر) */
+.impact-step {
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface-2);
+  border-right: 3px solid var(--accent-teal);
+}
+
+.impact-step.problem { border-right-color: var(--accent-warning); }
+.impact-step.action  { border-right-color: var(--accent-teal); }
+.impact-step.result  { border-right-color: var(--accent-gold); }
+
+/* =========================================================
+   خط زمانی عمودی (Interactive Timeline)
+   ========================================================= */
+.timeline-list {
+  position: relative;
+  padding-right: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.timeline-list::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  bottom: 8px;
+  right: 7px;
+  width: 2px;
+  background: linear-gradient(180deg, var(--accent-teal), var(--accent-gold));
+  opacity: 0.55;
+}
+
+.timeline-node {
+  position: relative;
+}
+
+.timeline-node::before {
+  content: '';
+  position: absolute;
+  right: -23px;
+  top: 18px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent-gold);
+  border: 3px solid var(--bg-main);
+  box-shadow: 0 0 0 2px var(--accent-gold-soft);
+}
+
+/* =========================================================
+   پخش‌کننده صوتی اختصاصی (Roots Media Audio Player)
+   ========================================================= */
+.audio-player {
+  background: var(--bg-surface-2);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+}
+
+.audio-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.audio-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 12px 0;
+}
+
+.audio-play-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: var(--gradient-brand);
+  color: var(--text-on-accent);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.audio-skip-btn {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  padding: 6px 10px;
+  border-radius: var(--radius-xs);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.audio-range {
+  width: 100%;
+  accent-color: var(--accent-teal);
+  cursor: pointer;
+}
+
+.audio-times {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+/* =========================================================
+   جست‌وجو، پروفایل و تنظیمات
+   ========================================================= */
+.search-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 42px 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  outline: none;
+  transition: border-color var(--t-fast) ease;
+}
+
+.search-input:focus {
+  border-color: var(--accent-teal);
+}
+
+.search-icon {
+  position: absolute;
+  right: 13px;
+  width: 18px;
+  height: 18px;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.stat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--accent-gold);
+  line-height: 1.2;
+}
+
+.stat-label {
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.setting-row:last-child {
+  border-bottom: none;
+}
+
+.setting-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.setting-sub {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+/* کلید تغییر حالت (Toggle Switch) */
+.switch {
+  position: relative;
+  width: 46px;
+  height: 26px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-surface-2);
+  border: 1px solid var(--border-strong);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.switch::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--text-primary);
+  transition: transform 0.22s var(--ease-smooth);
+}
+
+.switch.on {
+  background: var(--accent-teal);
+  border-color: var(--accent-teal);
+}
+
+.switch.on::after {
+  transform: translateX(-20px);
+  background: #FFFFFF;
+}
+
+
+/* =========================================================
+   فرم لاگین / ورود (login-overlay)
+   ========================================================= */
+#login-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  background: var(--bg-main);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-md);
+  animation: loginFadeIn 0.4s var(--ease-smooth) both;
+  overflow-y: auto;
+}
+
+#login-overlay.login-exit {
+  animation: loginFadeOut 0.35s var(--ease-smooth) forwards;
+}
+
+@keyframes loginFadeIn {
+  from { opacity: 0; transform: scale(0.97); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes loginFadeOut {
+  from { opacity: 1; transform: scale(1); }
+  to   { opacity: 0; transform: scale(1.03); }
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl) var(--space-lg);
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.login-logo {
+  width: 72px;
+  height: 72px;
+  margin-bottom: var(--space-xs);
+}
+
+.login-logo svg {
+  width: 100%;
+  height: 100%;
+}
+
+.login-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin: 0;
+  text-align: center;
+}
+
+.login-subtitle {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  margin: calc(-1 * var(--space-xs)) 0 var(--space-xs);
+  text-align: center;
+}
+
+.login-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.login-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-sm);
+}
+
+.login-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.login-field label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  padding-right: 2px;
+}
+
+.login-field input,
+.login-field select {
+  width: 100%;
+  background: var(--bg-surface-2);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  font-family: var(--font-main);
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  outline: none;
+  transition: border-color var(--t-fast), box-shadow var(--t-fast);
+  -webkit-appearance: none;
+  appearance: none;
+  box-sizing: border-box;
+}
+
+.login-field input::placeholder {
+  color: var(--text-muted);
+}
+
+.login-field input:focus,
+.login-field select:focus {
+  border-color: var(--accent-teal);
+  box-shadow: 0 0 0 3px var(--accent-teal-soft);
+}
+
+.login-field input.error,
+.login-field select.error {
+  border-color: var(--accent-danger);
+}
+
+/* wrapper برای select + فلش سفارشی */
+.login-select-wrap {
+  position: relative;
+}
+
+.login-select-wrap select {
+  padding-left: 36px;
+}
+
+.login-select-wrap .select-arrow {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.login-field select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.login-err {
+  font-size: 0.78rem;
+  color: var(--accent-danger);
+  min-height: 1em;
+  padding-right: 2px;
+}
+
+.login-submit {
+  margin-top: var(--space-xs);
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 13px;
+  border-radius: var(--radius-sm);
+}
+
+/* =========================================================
+   دانا — چت‌بات شناور
+   ========================================================= */
+#dana-root {
+  position: fixed;
+  left: 16px;
+  bottom: calc(var(--nav-height) + 12px);
+  z-index: 900;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* دکمه شناور FAB */
+#dana-fab {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--bg-card);
+  border: 1.5px solid var(--accent-teal);
+  border-radius: var(--radius-pill);
+  padding: 8px 14px 8px 10px;
+  cursor: pointer;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.28);
+  transition: transform var(--t-fast), box-shadow var(--t-fast);
+  color: var(--text-primary);
+}
+
+#dana-fab:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(0,0,0,0.35);
+}
+
+#dana-fab svg {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+}
+
+.dana-fab-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent-teal);
+}
+
+#dana-fab.dana-fab--open {
+  border-color: var(--accent-gold);
+}
+
+#dana-fab.dana-fab--open .dana-fab-label {
+  color: var(--accent-gold);
+}
+
+/* پنل اصلی */
+.dana-panel {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 0;
+  width: min(340px, calc(100vw - 32px));
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: danaSlideIn 0.25s var(--ease-smooth) both;
+  max-height: min(540px, calc(100dvh - var(--nav-height) - var(--header-height) - 80px));
+}
+
+.dana-panel[hidden] {
+  display: none;
+}
+
+@keyframes danaSlideIn {
+  from { opacity: 0; transform: translateY(12px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* هدر */
+.dana-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  background: linear-gradient(135deg, var(--accent-teal) 0%, var(--accent-gold) 100%);
+  flex-shrink: 0;
+}
+
+.dana-header-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dana-avatar {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.dana-header-info strong {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.2;
+}
+
+.dana-status {
+  font-size: 0.72rem;
+  color: rgba(255,255,255,0.82);
+}
+
+.dana-header button {
+  background: rgba(255,255,255,0.18);
+  border: none;
+  border-radius: var(--radius-pill);
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  color: #fff;
+  transition: background var(--t-fast);
+}
+
+.dana-header button:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+.dana-header button svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* فید پیام‌ها */
+.dana-feed {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  scroll-behavior: smooth;
+}
+
+/* حباب‌های پیام */
+.dana-bubble {
+  max-width: 86%;
+  padding: 9px 13px;
+  border-radius: var(--radius-md);
+  font-size: 0.86rem;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.dana-bubble--bot {
+  background: var(--bg-surface-2);
+  color: var(--text-primary);
+  border-bottom-right-radius: 4px;
+  align-self: flex-end;
+}
+
+.dana-bubble--user {
+  background: var(--accent-teal);
+  color: #fff;
+  border-bottom-left-radius: 4px;
+  align-self: flex-start;
+}
+
+/* تایپینگ ایندیکاتور */
+.dana-typing {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 14px;
+}
+
+.dana-typing span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--text-muted);
+  animation: danaTyping 1.1s infinite ease-in-out;
+}
+
+.dana-typing span:nth-child(2) { animation-delay: 0.18s; }
+.dana-typing span:nth-child(3) { animation-delay: 0.36s; }
+
+@keyframes danaTyping {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.5; }
+  30%            { transform: translateY(-5px); opacity: 1; }
+}
+
+/* سؤال‌های سریع */
+.dana-quick-wrap {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 6px 12px;
+  flex-shrink: 0;
+  scrollbar-width: none;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.dana-quick-wrap::-webkit-scrollbar { display: none; }
+
+.dana-quick {
+  flex-shrink: 0;
+  background: var(--accent-teal-soft);
+  border: 1px solid var(--accent-teal);
+  color: var(--accent-teal);
+  border-radius: var(--radius-pill);
+  padding: 5px 11px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background var(--t-fast);
+}
+
+.dana-quick:hover {
+  background: var(--accent-teal-soft);
+  opacity: 0.85;
+}
+
+/* نوار نوشتن */
+.dana-compose {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-top: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+}
+
+#dana-input {
+  flex: 1;
+  background: var(--bg-surface-2);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  padding: 8px 14px;
+  font-size: 0.88rem;
+  outline: none;
+  transition: border-color var(--t-fast);
+}
+
+#dana-input:focus {
+  border-color: var(--accent-teal);
+}
+
+#dana-send {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--accent-teal);
+  border: none;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background var(--t-fast), transform var(--t-fast);
+  color: #fff;
+}
+
+#dana-send:hover { transform: scale(1.08); }
+#dana-send svg { width: 16px; height: 16px; }
+
+/* دکمه تیکت */
+.dana-ticket-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent-gold);
+  background: var(--accent-gold-soft);
+  border: none;
+  border-top: 1px solid var(--border-subtle);
+  cursor: pointer;
+  transition: background var(--t-fast);
+  flex-shrink: 0;
+}
+
+.dana-ticket-btn:hover { opacity: 0.85; }
+
+/* فرم تیکت */
+.dana-ticket-form {
+  padding: 12px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-shrink: 0;
+  background: var(--bg-surface-2);
+}
+
+.dana-ticket-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent-gold);
+}
+
+.dana-ticket-input,
+.dana-ticket-textarea {
+  background: var(--bg-card);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  font-family: var(--font-main);
+  font-size: 0.84rem;
+  color: var(--text-primary);
+  outline: none;
+  resize: none;
+  transition: border-color var(--t-fast);
+}
+
+.dana-ticket-input:focus,
+.dana-ticket-textarea:focus {
+  border-color: var(--accent-gold);
+}
+
+/* =========================================================
+   انتخاب‌گر تم رنگی در پروفایل
+   ========================================================= */
+.color-theme-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+
+.color-theme-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  background: none;
+  border: 2px solid transparent;
+  border-radius: var(--radius-sm);
+  padding: 6px 4px;
+  cursor: pointer;
+  transition: border-color var(--t-fast), background var(--t-fast);
+}
+
+.color-theme-btn:hover {
+  background: var(--bg-surface-2);
+}
+
+.color-theme-btn.active {
+  border-color: var(--accent-teal);
+  background: var(--accent-teal-soft);
+}
+
+.color-theme-swatch {
+  display: block;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.22);
+  flex-shrink: 0;
+}
+
+.color-theme-name {
+  font-size: 0.65rem;
+  color: var(--text-secondary);
+  text-align: center;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.color-theme-btn.active .color-theme-name {
+  color: var(--accent-teal);
+  font-weight: 700;
+}
+
+/* =========================================================
+   صفحه دانا — ساختار چت واقعی
+   ========================================================= */
+
+/* wrapper اصلی — flex column پر کننده ارتفاع */
+.dana-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg-main);
+}
+
+/* هدر ثابت بالا */
+.dana-page-header {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: linear-gradient(135deg, var(--accent-teal) 0%, var(--accent-gold) 100%);
+  padding: 14px 18px;
+}
+
+.dana-page-avatar {
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+.dana-page-name {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.2;
+}
+
+.dana-page-role {
+  display: block;
+  font-size: 0.75rem;
+  color: rgba(255,255,255,.82);
+  margin-top: 2px;
+}
+
+/* فید scrollable — تمام فضای خالی */
+.dana-page-feed {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 14px 14px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  scroll-behavior: smooth;
+}
+
+/* لینک داخل پیام دانا */
+.dana-link-btn {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 8px;
+  padding: 5px 12px;
+  background: var(--accent-teal-soft);
+  border: 1px solid var(--accent-teal);
+  border-radius: var(--radius-pill);
+  color: var(--accent-teal);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity var(--t-fast);
+}
+.dana-link-btn:hover { opacity: .82; }
+
+/* سؤال‌های سریع */
+.dana-quick-wrap--page {
+  flex-shrink: 0;
+  display: flex;
+  gap: 7px;
+  overflow-x: auto;
+  padding: 7px 14px;
+  border-top: 1px solid var(--border-subtle);
+  scrollbar-width: none;
+  background: var(--bg-main);
+}
+.dana-quick-wrap--page::-webkit-scrollbar { display: none; }
+
+/* نوار تایپ ثابت پایین */
+.dana-compose--page {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-top: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+}
+
+#dana-page-input {
+  flex: 1;
+  background: var(--bg-surface-2);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  padding: 9px 14px;
+  font-size: 0.88rem;
+  font-family: var(--font-main);
+  color: var(--text-primary);
+  outline: none;
+  transition: border-color var(--t-fast);
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+#dana-page-input::placeholder {
+  color: var(--text-muted);
+}
+
+#dana-page-input:focus {
+  border-color: var(--accent-teal);
+  box-shadow: 0 0 0 3px var(--accent-teal-soft);
+}
+
+#dana-page-send {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--accent-teal);
+  border: none;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  color: #fff;
+  transition: background var(--t-fast), transform var(--t-fast);
+}
+
+#dana-page-send:hover { transform: scale(1.08); }
+#dana-page-send svg { width: 15px; height: 15px; }
+
+/* بخش تیکت ثابت پایین */
+.dana-ticket-section {
+  flex-shrink: 0;
+  background: var(--bg-card);
+  border-top: 1px solid var(--border-subtle);
+  overflow: hidden;
+}
+
+.dana-ticket-toggle-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 14px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent-gold);
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: right;
+}
+.dana-ticket-toggle-btn:hover { background: var(--accent-gold-soft); }
+
+.dana-ticket-form-wrap {
+  flex-direction: column;
+  gap: 10px;
+  padding: 0 14px 14px;
+  border-top: 1px solid var(--border-subtle);
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+/* کارت کد پیگیری در فید */
+.dana-ticket-result-card {
+  background: linear-gradient(135deg, var(--accent-teal-soft), var(--accent-gold-soft));
+  border: 1.5px solid var(--accent-gold);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.dana-ticket-result-label {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.dana-ticket-result-code {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: var(--accent-gold);
+  font-family: monospace;
+  background: var(--bg-surface-2);
+  padding: 8px 18px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--accent-gold);
+}
+
+.dana-copy-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 16px;
+  background: var(--accent-teal);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-pill);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity var(--t-fast);
+}
+.dana-copy-btn:hover { opacity: .88; }
+
+/* تاریخچه تیکت‌ها — داخل فید */
+.dana-ticket-card {
+  background: var(--bg-surface-2);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 10px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.dana-ticket-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.dana-ticket-code {
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  color: var(--accent-teal);
+  font-family: monospace;
+}
+
+.dana-ticket-subject-text {
+  font-size: 0.84rem;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.dana-history-title {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  text-align: center;
+  padding: 4px 0 2px;
+}
+
+/* =========================================================
+   PWA install banner
+   ========================================================= */
+.pwa-banner {
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: linear-gradient(135deg, var(--accent-teal-soft), var(--accent-gold-soft));
+  border: 1px solid var(--accent-teal);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  flex-wrap: wrap;
+}
+
+.pwa-banner-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* =========================================================
+   badge / دستاورد در پروفایل
+   ========================================================= */
+.badge-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.badge-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 10px 6px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-subtle);
+  text-align: center;
+  transition: border-color var(--t-fast);
+}
+
+.badge-item--unlocked {
+  background: var(--accent-teal-soft);
+  border-color: var(--accent-teal);
+}
+
+.badge-item--locked {
+  opacity: 0.45;
+}
+
+.badge-icon {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.badge-label {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  line-height: 1.2;
+}
+
+.badge-item--unlocked .badge-label {
+  color: var(--accent-teal);
+}
